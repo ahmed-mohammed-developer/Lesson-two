@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>آلة حاسبة بسيطة</title>
+      <!-- ربط ملف CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator">
+        <h2>آلة حاسبة بسيطة</h2>
+        <input type="number" id="num1" placeholder="العدد الأول">
+        <input type="number" id="num2" placeholder="العدد الثاني">
+        <br>
+        <button onclick="showResult('sum')">جمع</button>
+        <button onclick="showResult('subtract')">طرح</button>
+        <button onclick="showResult('multiply')">ضرب</button>
+        <button onclick="showResult('divide')">قسمة</button>
+        <div class="result" id="result">النتيجة: </div>
+    </div>
+      <!-- ربط ملف JavaScript -->
+       <script src="script.js"></script>
+</body>
+</html>
